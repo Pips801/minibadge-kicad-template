@@ -1,6 +1,6 @@
 # KiCad 7/8/9(?) Minibadge Template
 
-## How to import and use template
+## How to import and use template - Windows
 * Open KiCad
 * Go to **File -> New Project From Template**
 * ![image](https://github.com/user-attachments/assets/6f3ff106-a5fc-41d8-ba4a-7dc359e2a5c6)
@@ -10,10 +10,34 @@
 * Copy this folder into the templates folder
 * ![image](https://github.com/user-attachments/assets/be31c697-9768-456e-91f3-752edbe1b31e)
 * Close and Re-Open the KiCad New Project From Template window
+
 * Go to **User Templates**
 * You will see the SAINTCON Minibadge Template
 * ![image](https://github.com/user-attachments/assets/ff9301dd-f89c-4c74-ac33-b4ed6d4642ae)
 * Click **OK**
 * Name your Minibadge project and select a location
 
-Adapted from the Minibadge framework found here https://github.com/lukejenkins/minibadge
+## How to import and use template - Mac
+* Open KiCad
+* Go to **File -> New Project From Template**
+* ![image](https://github.com/user-attachments/assets/6f3ff106-a5fc-41d8-ba4a-7dc359e2a5c6)
+* Go to **User Templates**
+* ![image](https://github.com/user-attachments/assets/33b7ad00-db5b-4fff-b912-9ab126c43c0d)
+
+* Copy the default path to the Templates folder (your documents folder) and open it up
+* Copy this folder into the templates folder
+* ![image](https://github.com/user-attachments/assets/25181a66-73a9-4612-a919-307a502be810)
+
+* Close and Re-Open the KiCad New Project From Template window
+
+* Go to **User Templates**
+* You will see the SAINTCON Minibadge Template
+* ![image](https://github.com/user-attachments/assets/77c79645-accd-47f5-8b7d-2429746b5bd8)
+
+* Click **OK**
+* Name your Minibadge project and select a location
+
+
+
+
+
